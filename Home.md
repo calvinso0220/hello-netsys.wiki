@@ -11,4 +11,4 @@ Welcome to the hello-netsys wiki!
 [GOOGLE](http://www.google.com)
 
 [[HOME]]
-[[here]https://github.com/calvinso0220/hello-netsys/wiki/HOME]
+[[here|https://github.com/calvinso0220/hello-netsys/wiki/HOME]]
